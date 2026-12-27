@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+id = "cherry_shader_loader"
+version = "0.2.0"
+name = "Cherry-Shader-Loader"
+tagline = "一键套用玄厘制作的 Blender 角色渲染预设"
+maintainer = "玄厘 (redmooyu)"
+type = "add-on"
+blender_version_min = "5.3.0"
+license = ["SPDX:GPL-3.0-or-later"]
+tags = ["Material", "Render"]
+
+[permissions]
+files = "读取本地渲染工程、贴图和预设，另存精简预设"
